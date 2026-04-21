@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "TrainModel",
+            "request": "launch",
+            "mainClass": "com.shear.ml4.TrainModel",
+            "projectName": "module1"
+        },
+        {
+            "type": "java",
+            "name": "Run Module1 Analyzer",
+            "request": "launch",
+            "mainClass": "com.shear.MainAnalyzer",
+            "projectName": "module1",
+            "args": [
+                "shear-module1/dataset/testinput/TestComponent.jar"
+            ]
+        }
+    ]
+}
